@@ -29,7 +29,7 @@ Currently learning **React.js, Django, and Java Full Stack Development**.
 ---
 
 ## 🌐 Live Portfolio
-🔗 **View My Portfolio:** [Click Here](https://kaishwarya2429.github.io/aishwarya-portfolio/)
+🔗 **View My Portfolio:** [Click Here]https://github.com/KAishwarya2429/aishwarya-portfolio.
 
 ---
 
